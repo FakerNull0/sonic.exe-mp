@@ -523,7 +523,7 @@
   },
   {
    "id": 73,
-   "image": "../../Textures/Zones/.../dot_eggstatue.apng",
+   "image": "../../Textures/Zones/dotdotdot/dot_eggstatue.apng",
    "imagewidth": 58,
    "imageheight": 70,
    "type": "obj_eggstatue"

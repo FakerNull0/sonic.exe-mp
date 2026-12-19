@@ -168,21 +168,21 @@ deserttown_tiles3_1 = { file = "Zones/DesertTown/deserttown_tiles3_1.png" }
 deserttown_tiles3_2 = { file = "Zones/DesertTown/deserttown_tiles3_2.png" }
 deserttown_tiles_1 = { file = "Zones/DesertTown/deserttown_tiles_1.png", fps = 0 }
 deserttown_tiles_2 = { file = "Zones/DesertTown/deserttown_tiles_2.png", fps = 0 }
-dot_eggstatue = { file = "Zones/.../dot_eggstatue.apng", origin = [29, 70], bbox_mode = "manual", bbox = [12, 18, 45, 69] }
-dot_fountain = { file = "Zones/.../dot_fountain.apng" }
-dot_fountain2 = { file = "Zones/.../dot_fountain2.png" }
-dot_fountain3 = { file = "Zones/.../dot_fountain3.apng" }
-dot_tiles1_1 = { file = "Zones/.../dot_tiles1_1.png" }
-dot_tiles1_2 = { file = "Zones/.../dot_tiles1_2.png" }
-dot_tiles1_3 = { file = "Zones/.../dot_tiles1_3.png" }
-dot_tiles1_4 = { file = "Zones/.../dot_tiles1_4.png" }
-dot_tiles_1 = { file = "Zones/.../dot_tiles_1.png" }
-dot_tiles_2 = { file = "Zones/.../dot_tiles_2.png" }
-dot_tiles_3 = { file = "Zones/.../dot_tiles_3.png" }
-dot_tiles_4 = { file = "Zones/.../dot_tiles_4.png" }
-dotdotdot = { file = "Zones/.../dotdotdot.apng" }
-dotdotdot2 = { file = "Zones/.../dotdotdot2.apng" }
-dotdotdot3 = { file = "Zones/.../dotdotdot3.apng" }
+dot_eggstatue = { file = "Zones/dotdotdot/dot_eggstatue.apng", origin = [29, 70], bbox_mode = "manual", bbox = [12, 18, 45, 69] }
+dot_fountain = { file = "Zones/dotdotdot/dot_fountain.apng" }
+dot_fountain2 = { file = "Zones/dotdotdot/dot_fountain2.png" }
+dot_fountain3 = { file = "Zones/dotdotdot/dot_fountain3.apng" }
+dot_tiles1_1 = { file = "Zones/dotdotdot/dot_tiles1_1.png" }
+dot_tiles1_2 = { file = "Zones/dotdotdot/dot_tiles1_2.png" }
+dot_tiles1_3 = { file = "Zones/dotdotdot/dot_tiles1_3.png" }
+dot_tiles1_4 = { file = "Zones/dotdotdot/dot_tiles1_4.png" }
+dot_tiles_1 = { file = "Zones/dotdotdot/dot_tiles_1.png" }
+dot_tiles_2 = { file = "Zones/dotdotdot/dot_tiles_2.png" }
+dot_tiles_3 = { file = "Zones/dotdotdot/dot_tiles_3.png" }
+dot_tiles_4 = { file = "Zones/dotdotdot/dot_tiles_4.png" }
+dotdotdot = { file = "Zones/dotdotdot/dotdotdot.apng" }
+dotdotdot2 = { file = "Zones/dotdotdot/dotdotdot2.apng" }
+dotdotdot3 = { file = "Zones/dotdotdot/dotdotdot3.apng" }
 dt = { file = "Zones/DesertTown/dt.png" }
 dt2 = { file = "Zones/DesertTown/dt2.png" }
 dt3 = { file = "Zones/DesertTown/dt3.png" }

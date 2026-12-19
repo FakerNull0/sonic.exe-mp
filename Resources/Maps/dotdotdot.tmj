@@ -111,7 +111,7 @@
       "type": "imagelayer",
       "id": 2,
       "name": "Background",
-      "image": "../Textures/Zones/.../dotdotdot.apng",
+      "image": "../Textures/Zones/dotdotdot/dotdotdot.apng",
       "imagewidth": 456,
       "imageheight": 240,
       "repeatx": true,
