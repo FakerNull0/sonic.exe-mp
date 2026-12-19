@@ -368,7 +368,15 @@ impl Player {
             }
             _ => {}
         }
-        self.xspd = if cfg.springs.keep_speed_across { self.xspd + xdir } else { xdir };
+        
+        if xdir != 0.0 {
+            self.xspd = xdir;
+        } else {
+            self.xspd = if cfg.springs.keep_speed_across { self.xspd + xdir } else { xdir };
+        }
+        
+        self.yspd = ydir;
+        self.rising_from_jump = false;
         self.yspd = ydir;
         self.rising_from_jump = false;
         self.is_boosting = false;
