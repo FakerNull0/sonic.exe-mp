@@ -114,19 +114,19 @@
   },
   {
    "id": 17,
-   "image": "../../Textures/Zones/.../dotdotdot.apng",
+   "image": "../../Textures/Zones/dotdotdot/dotdotdot.apng",
    "imagewidth": 456,
    "imageheight": 240
   },
   {
    "id": 18,
-   "image": "../../Textures/Zones/.../dotdotdot2.apng",
+   "image": "../../Textures/Zones/dotdotdot/dotdotdot2.apng",
    "imagewidth": 456,
    "imageheight": 240
   },
   {
    "id": 19,
-   "image": "../../Textures/Zones/.../dotdotdot3.apng",
+   "image": "../../Textures/Zones/dotdotdot/dotdotdot3.apng",
    "imagewidth": 456,
    "imageheight": 240
   },
@@ -1290,37 +1290,37 @@
   },
   {
    "id": 216,
-   "image": "../../Textures/Zones/.../dot_eggstatue.apng",
+   "image": "../../Textures/Zones/dotdotdot/dot_eggstatue.apng",
    "imagewidth": 58,
    "imageheight": 70
   },
   {
    "id": 217,
-   "image": "../../Textures/Zones/.../dot_fountain.apng",
+   "image": "../../Textures/Zones/dotdotdot/dot_fountain.apng",
    "imagewidth": 122,
    "imageheight": 90
   },
   {
    "id": 218,
-   "image": "../../Textures/Zones/.../dot_fountain2.png",
+   "image": "../../Textures/Zones/dotdotdot/dot_fountain2.png",
    "imagewidth": 122,
    "imageheight": 90
   },
   {
    "id": 219,
-   "image": "../../Textures/Zones/.../dot_fountain3.apng",
+   "image": "../../Textures/Zones/dotdotdot/dot_fountain3.apng",
    "imagewidth": 122,
    "imageheight": 90
   },
   {
    "id": 220,
-   "image": "../../Textures/Zones/.../dot_tiles_1.png",
+   "image": "../../Textures/Zones/dotdotdot/dot_tiles_1.png",
    "imagewidth": 1136,
    "imageheight": 1888
   },
   {
    "id": 221,
-   "image": "../../Textures/Zones/.../dot_tiles1_1.png",
+   "image": "../../Textures/Zones/dotdotdot/dot_tiles1_1.png",
    "imagewidth": 1136,
    "imageheight": 1888
   },
@@ -5358,37 +5358,37 @@
   },
   {
    "id": 908,
-   "image": "../../Textures/Zones/.../dot_tiles_2.png",
+   "image": "../../Textures/Zones/dotdotdot/dot_tiles_2.png",
    "imagewidth": 1136,
    "imageheight": 1888
   },
   {
    "id": 909,
-   "image": "../../Textures/Zones/.../dot_tiles_3.png",
+   "image": "../../Textures/Zones/dotdotdot/dot_tiles_3.png",
    "imagewidth": 1136,
    "imageheight": 1888
   },
   {
    "id": 910,
-   "image": "../../Textures/Zones/.../dot_tiles_4.png",
+   "image": "../../Textures/Zones/dotdotdot/dot_tiles_4.png",
    "imagewidth": 1136,
    "imageheight": 1888
   },
   {
    "id": 911,
-   "image": "../../Textures/Zones/.../dot_tiles1_2.png",
+   "image": "../../Textures/Zones/dotdotdot/dot_tiles1_2.png",
    "imagewidth": 1136,
    "imageheight": 1888
   },
   {
    "id": 912,
-   "image": "../../Textures/Zones/.../dot_tiles1_3.png",
+   "image": "../../Textures/Zones/dotdotdot/dot_tiles1_3.png",
    "imagewidth": 1136,
    "imageheight": 1888
   },
   {
    "id": 913,
-   "image": "../../Textures/Zones/.../dot_tiles1_4.png",
+   "image": "../../Textures/Zones/dotdotdot/dot_tiles1_4.png",
    "imagewidth": 1136,
    "imageheight": 1888
   },
